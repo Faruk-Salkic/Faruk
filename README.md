@@ -42,4 +42,4 @@ This repo is my personal knowledge base. Notes, templates, and workflow ideas I 
 
 ---
 
-<sub>Last updated: 2026-12-08</sub>
+<sub>Last updated: 2026-12-09</sub>
